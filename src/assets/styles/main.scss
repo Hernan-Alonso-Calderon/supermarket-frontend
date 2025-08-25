@@ -1,0 +1,16 @@
+:root {
+  --Inter: 'Inter', sans-serif;
+}
+
+body {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--Inter);
+}
+
+button {
+  border: none;
+  cursor: pointer;
+}
